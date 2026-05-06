@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1778083005717,
+    "date": "06/05/2026, 22.56.45",
+    "description": "beli bensin 50000",
+    "category": "transport",
+    "amount": 50000,
+    "advice": "Pengeluaran masih wajar, tetap terkontrol."
+  },
+  {
+    "id": 1778083021964,
+    "date": "06/05/2026, 22.57.01",
+    "description": "makan siang 30000",
+    "category": "makanan",
+    "amount": 30000,
+    "advice": "Pengeluaran masih wajar, tetap terkontrol."
+  }
+]
